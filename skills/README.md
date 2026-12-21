@@ -21,3 +21,15 @@ A lista oficial de skills, com quando usar cada uma, fica na seção **Skills** 
 3. Registre a skill em dois lugares: na tabela da seção **Skills** do `AGENTS.md`, para o agente saber quando usá-la, e na tabela de skills do `README.md`, para o estudante saber que ela existe.
 
 Mantenha a skill curta e direta. Ela é lida pelo agente a cada uso, então cada linha a mais custa tokens.
+## Análise de Vulnerabilidades
+
+**Caminho:** `vulnerability-analysis/SKILL.md`
+
+Especializa o DIO Agent na identificação, avaliação e correção de vulnerabilidades em aplicações e códigos.
+
+Funcionalidades:
+- Identificação de falhas de segurança.
+- Avaliação de impacto, probabilidade e severidade.
+- Mapeamento MITRE ATT&CK.
+- Recomendações de correção.
+- Validação de segurança em ambientes autorizados.
